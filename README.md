@@ -1,0 +1,2 @@
+# Modbus_OSD_Luckfox_Nova_RK3308B_HKarmLinux64SDK
+Windows10上CLion开发，远程部署到ubuntu(VMware虚拟机)，打包后发送到Luckfox Nova。利用海康armLinux64SDK，在Luckfox_Nova上运行，通过开发板的UART1串口监听传感器数据，然后叠加到海康IPC上
